@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# logs are usually excluded so we don't commit personal organization history or huge logs
+logs/
+!logs/.gitkeep
+
+# IDEs
+.vscode/
+.idea/
+
+# Virtual Environments
+venv/
+env/
+.venv/

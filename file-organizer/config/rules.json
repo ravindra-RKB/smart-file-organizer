@@ -1,0 +1,25 @@
+{
+  "rules": [
+    {
+      "extension": ".pdf",
+      "destination": "Documents/PDFs"
+    },
+    {
+      "extension": ".jpg",
+      "destination": "Images/JPG"
+    },
+    {
+      "extension": ".png",
+      "destination": "Images/PNG"
+    },
+    {
+      "extension": ".mp4",
+      "destination": "Videos"
+    },
+    {
+      "min_size_mb": 100,
+      "destination": "LargeFiles"
+    }
+  ],
+  "ignore": [".exe", ".sys", ".tmp"]
+}
